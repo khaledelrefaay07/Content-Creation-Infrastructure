@@ -1,0 +1,18 @@
+# ملفات مؤقتة ونتاجات ثقيلة مش مكانها في المستودع
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.srt
+output/
+build/
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+.venv/
+node_modules/
